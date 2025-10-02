@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elaf – Company Profile</title>
+  <meta name="description" content="Company profile website for Elaf Bent Yousef Ibn Hassan Al‑Qurash Institution.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home">
+    <img src="assets/logo.svg" alt="Elaf Logo" width="40" height="40">
+    <span id="brand-text">Elaf Bent Yousef Ibn Hassan Al‑Qurash Institution</span>
+  </a>
+  <nav class="site-nav" aria-label="Primary">
+    <a href="#about" id="nav-about">About</a>
+    <a href="#vision" id="nav-vision">Vision & Mission</a>
+    <a href="#services" id="nav-services">Services</a>
+    <a href="#projects" id="nav-projects">Projects</a>
+    <a href="#team" id="nav-team">Team</a>
+    <a href="#contact" id="nav-contact">Contact</a>
+  </nav>
+  <div class="toggles">
+    <button id="langToggle" class="btn" aria-label="Toggle language">AR</button>
+    <button id="themeToggle" class="btn" aria-label="Toggle theme">☾</button>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="hero-content">
+      <h1 id="hero-title">Company Profile</h1>
+      <p id="tagline">Committed to innovation, compassion, and excellence</p>
+      <a href="#contact" class="btn primary" id="cta-btn">Get in touch</a>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title" id="about-title">About Us</h2>
+      <p class="lead" id="about-body">...</p>
+    </div>
+  </section>
+
+  <section id="vision" class="section alt">
+    <div class="container split">
+      <div>
+        <h2 class="section-title" id="vision-mission-title">Vision & Mission</h2>
+        <h3 id="vision-title">Vision</h3>
+        <p id="vision-body"></p>
+        <h3 id="mission-title">Mission</h3>
+        <p id="mission-body"></p>
+      </div>
+      <img src="assets/logo.svg" class="decor" alt="" loading="lazy">
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="section-title" id="services-title">Our Services</h2>
+      <div class="grid" id="services-grid">
+        <!-- Services injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section alt">
+    <div class="container">
+      <h2 class="section-title" id="projects-title">Projects</h2>
+      <div class="cards" id="projects-grid">
+        <!-- Projects injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <section id="team" class="section">
+    <div class="container">
+      <h2 class="section-title" id="team-title">Our Team</h2>
+      <div class="team" id="team-grid">
+        <!-- Team injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container contact-wrap">
+      <div class="contact-card">
+        <h2 class="section-title" id="contact-title">Contact Us</h2>
+        <ul class="contact-list">
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.134 2 5 5.134 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.866-3.134-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+            <span id="contact-address">Taif, Khalid Bin Al‑Waleed Street, Al‑Qamariah District</span>
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.91 15.91 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V21a1 1 0 01-1 1C10.85 22 2 13.15 2 2a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.24 1.01l-2.21 2.2z"/></svg>
+            <a href="tel:+966506990931" id="contact-phone">+966 50 699 0931</a>
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20v16H2V4zm2 2v12h16V6H4zm8 6l8-6H4l8 6z"/></svg>
+            <a href="mailto:Gamalseen@gmail.com" id="contact-email">Gamalseen@gmail.com</a>
+          </li>
+        </ul>
+      </div>
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks! We will reach out soon.');">
+        <div class="row">
+          <label><span>Name</span><input type="text" required placeholder="Your name"></label>
+          <label><span>Email</span><input type="email" required placeholder="you@example.com"></label>
+        </div>
+        <label><span>Message</span><textarea rows="5" required placeholder="How can we help?"></textarea></label>
+        <button class="btn primary" type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container foot">
+    <small>© <span id="year"></span> <span id="brand-text-footer">Elaf Bent Yousef Ibn Hassan Al‑Qurash Institution</span> — <span id="footer-rights">All rights reserved.</span></small>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
